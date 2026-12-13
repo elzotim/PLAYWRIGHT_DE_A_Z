@@ -28,6 +28,8 @@ export class Connection {
     // Elle utilise `page.goto()` pour naviguer vers l’adresse passée en paramètre.
     async OuvrirPageConnection(url: string) {
         await this.page.goto(url);
+        console.log(await this.page.title());
+        await this.page.screenshot({ path: 'Accueil.png' });
     }
 
     // Méthode pour effectuer la connexion :
@@ -39,4 +41,9 @@ export class Connection {
         await this.SaisiMdp.fill(MdpValeur);             // Saisie du mot de passe
         await this.ButtonConnex.click();                 // Clic sur le bouton pour se connecter
     }
+
+
+    async closeBrowser() {
+        await this.page.close();
+      }
 }

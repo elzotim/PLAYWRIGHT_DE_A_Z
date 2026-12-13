@@ -26,6 +26,10 @@ test('Handle New Page', async ({ context }) => {
 
   // Récupère la nouvelle page qui s'est ouverte
   const newPage = await pagePromise;
+  await page.getByRole('button', { name: '×' }).click();
+  await page.getByRole('link', { name: 'Buzz' }).click();
+  await page.getByRole('link', { name: 'Buzz' }).click();
+  await page.getByRole('button', { name: 'Share Photos' }).click();
 
   // Clique sur un bouton dans la nouvelle page
   await newPage.locator("[value='Code In It']").click();
