@@ -2,7 +2,8 @@
   "name": "orangehrm-playwright-pom",
   "version": "1.0.0",
   "scripts": {
-    "test": "npx playwright test"
+    "test": "npx playwright test",
+    "build": "tsc"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
