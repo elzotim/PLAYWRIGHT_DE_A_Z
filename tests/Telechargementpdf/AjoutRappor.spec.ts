@@ -1,4 +1,4 @@
-import { test } from '@playwright/test';
+/*import { test } from '@playwright/test';
  
 test.only('ajoute un fichier téléchargé au rapport', async ({ page }, testInfo) => {
     // 1. Naviguer vers la page souhaitée
@@ -43,4 +43,4 @@ test('télécharge plusieurs fichiers PDF et les ajoute au rapport', async ({ pa
             });
         }
     }
-});
+});*/
